@@ -1,6 +1,6 @@
 [AutoProxy 0.2.9]
 ! Title: SmartProxy Rules
-! Last Modified: 2027-01-01 04:35:14
+! Last Modified: 2027-01-02 03:59:35
 ! Total Rules: 1223
 ! Homepage: https://github.com/salarcode/SmartProxy
 
